@@ -1,4 +1,4 @@
-This project was dome in grade 10 as part of the ICS3U class - Introduction to Computer Science
+This project was done in grade 10 as part of the ICS3U class - Introduction to Computer Science (grade 11 level class)
 
 ![image](https://user-images.githubusercontent.com/117045405/216495935-8ba13f54-f9ea-48e2-a6ba-4528165f9b02.png)
 
